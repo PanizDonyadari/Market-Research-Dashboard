@@ -1,8 +1,7 @@
 # Baby Diaper Market Research Dashboard | Power BI
 
 ## Dashboard Preview
-[**Watch Dashboard Demo (MP4)**](https://github.com/PanizDonyadari/Market-Research-Dashboard/raw/refs/heads/main/Baby%20Diaper%20Dashboard.mp4)
-
+[Watch Dashboard Demo (MP4)](https://raw.githubusercontent.com/PanizDonyadari/Market-Research-Dashboard/main/Price%20Sensitivity%20Meter.mp4)
 ## Project Overview
 An interactive Power BI dashboard analyzing consumer insights and brand performance in the baby diaper market.
 
